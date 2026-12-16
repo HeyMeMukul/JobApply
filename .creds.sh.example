@@ -1,0 +1,21 @@
+# Copy this file to .creds.sh and fill in your values.
+# The real .creds.sh is gitignored and must NEVER be committed.
+#   cp .creds.sh.example .creds.sh
+#   chmod 600 .creds.sh
+#
+# Gmail: create an App Password (requires 2-Step Verification):
+#   Google Account > Security > 2-Step Verification > App passwords
+# Use the 16-character app password here, NOT your normal account password.
+#
+# The Python scripts read simple KEY=VALUE lines safely (they do not execute
+# this file as shell), and environment variables override these values.
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_SECURITY=starttls   # starttls | ssl | none
+
+SMTP_USER=you@gmail.com
+SMTP_PASS=your-16-char-app-password
+
+EMAIL_FROM=you@gmail.com
+EMAIL_TO=you@gmail.com

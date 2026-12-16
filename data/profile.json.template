@@ -1,0 +1,46 @@
+{
+  "name": "",
+  "headline": "",
+  "location": "",
+  "email": "",
+  "phone": "",
+  "links": {
+    "github": "",
+    "linkedin": "",
+    "portfolio": ""
+  },
+  "skills": [],
+  "experience": [
+    {
+      "company": "",
+      "title": "",
+      "start": "",
+      "end": "",
+      "bullets": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "",
+      "description": "",
+      "url": "",
+      "technologies": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "",
+      "degree": "",
+      "field": "",
+      "start": "",
+      "end": ""
+    }
+  ],
+  "preferences": {
+    "roles": [],
+    "locations": [],
+    "remote_ok": true,
+    "min_salary": 0,
+    "visa_sponsorship_needed": false
+  }
+}

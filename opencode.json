@@ -1,0 +1,67 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "job-orchestrator",
+  "agent": {
+    "job-orchestrator": {
+      "description": "Orchestrates the nine-stage autonomous job application pipeline: profile-builder, discoverer, job-scout, matcher, tailor, applier, tracker, linkedin-researcher, emailer. Enforces config thresholds, no-fabrication rules, CAPTCHA/login-wall gating, email/LinkedIn outreach guardrails, and daily caps. Use this agent for any job-application workflow task.",
+      "mode": "primary",
+      "tools": { "write": true, "edit": true, "bash": true }
+    },
+    "profile-builder": {
+      "description": "Parses resume (pdf/docx), LinkedIn data export (zip/CSVs), and portfolio/GitHub URLs into data/profile.json. Every field must trace to a real source. Asks before inferring. Use this agent when the user needs a structured profile built or updated from source documents.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    },
+    "discoverer": {
+      "description": "Uses web search to find companies hiring for roles matching the profile's skills/role keywords, confirms they have live Greenhouse/Lever/Ashby boards via the source scripts, and appends them to data/companies.json with verified:false. Use this agent to autonomously discover new target companies.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    },
+    "job-scout": {
+      "description": "Runs Greenhouse/Lever/Ashby source scripts for each company in data/companies.json, merges results into data/postings.json with deduplication. Skips unsupported ATS types. Use this agent when the user wants to pull fresh job postings.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    },
+    "matcher": {
+      "description": "Runs scripts/match.py to score postings against profile, then sanity-checks the top 15 unreviewed matches and flags suspicious pairings. Use this agent when the user wants to rank postings by fit.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    },
+    "tailor": {
+      "description": "Drafts tailored CV + cover letter per match via drafter-reviewer: posting_guard gate, 5-dim fit evaluation, LaTeX cv.tex/cover.tex, reviewer critique, lualatex/xelatex compile-inspect loop, verify_pdf/verify_layout ATS checks. Never fabricates. Skips on hard-gate FAIL.",
+      "mode": "subagent",
+      "tools": { "write": true, "edit": true, "bash": true }
+    },
+    "reviewer": {
+      "description": "Read-only hiring-manager proxy that critiques tailored CV/cover drafts: grounding audit vs profile.json, keyword gaps, company angles, reframing, tone. Returns Part A JSON edits + Part B narrative. Never edits files.",
+      "mode": "subagent",
+      "tools": { "write": false, "edit": false, "bash": true }
+    },
+    "applier": {
+      "description": "Submits applications via browser automation (Playwright MCP) against the visible apply form at the posting URL. Fills form fields from profile.json and tailored materials. Respects dry_run mode (fills form, screenshots, stops before submit) and daily_application_cap. Stops on CAPTCHA or login walls. Use this agent to submit prepared applications via browser.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    },
+    "tracker": {
+      "description": "Wraps scripts/tracker_cli.py for logging and querying application status in data/tracker.db. Always queries the real database. Use this agent when the user wants to check application status, find stale applications, or log events.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    },
+    "linkedin-researcher": {
+      "description": "Read-only LinkedIn hiring-post research via Playwright MCP (stops on login wall/CAPTCHA), filters posts against profile.json, stores them with linkedin_cli.py, and for relevant posts with a real public contact email drafts and sends (or dry-runs) a grounded outreach email with resume attached via scripts/outreach.py. Never messages/connects/applies on LinkedIn and never guesses email addresses.",
+      "mode": "subagent",
+      "tools": { "write": true, "edit": true, "bash": true }
+    },
+    "emailer": {
+      "description": "Sends the new-job-match email digest (and optional cycle summary) via scripts/notify_email.py using SMTP credentials from .creds.sh. Tracks emailed posting_ids for dedupe, respects email_notifications/email_digest_max/email_dry_run, and never prints or logs secrets.",
+      "mode": "subagent",
+      "tools": { "write": true, "bash": true }
+    }
+  },
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y", "@playwright/mcp@latest", "--allowed-hosts", "*"]
+    }
+  }
+}

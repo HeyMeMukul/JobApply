@@ -1,0 +1,199 @@
+[
+  {
+    "_comment": "legacy example entry from v1 framework",
+    "company": "ExampleCorp",
+    "ats": "greenhouse",
+    "board_token": "examplecorp",
+    "verified": false,
+    "discovered_at": null
+  },
+  {
+    "company": "stripe",
+    "ats": "greenhouse",
+    "board_token": "stripe",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "cloudflare",
+    "ats": "greenhouse",
+    "board_token": "cloudflare",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "gitlab",
+    "ats": "greenhouse",
+    "board_token": "gitlab",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "robinhood",
+    "ats": "greenhouse",
+    "board_token": "robinhood",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "mongodb",
+    "ats": "greenhouse",
+    "board_token": "mongodb",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "coinbase",
+    "ats": "greenhouse",
+    "board_token": "coinbase",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "reddit",
+    "ats": "greenhouse",
+    "board_token": "reddit",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "chime",
+    "ats": "greenhouse",
+    "board_token": "chime",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "brex",
+    "ats": "greenhouse",
+    "board_token": "brex",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "webflow",
+    "ats": "greenhouse",
+    "board_token": "webflow",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "twilio",
+    "ats": "greenhouse",
+    "board_token": "twilio",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "affirm",
+    "ats": "greenhouse",
+    "board_token": "affirm",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "flexport",
+    "ats": "greenhouse",
+    "board_token": "flexport",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "figma",
+    "ats": "greenhouse",
+    "board_token": "figma",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "anthropic",
+    "ats": "greenhouse",
+    "board_token": "anthropic",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "block",
+    "ats": "greenhouse",
+    "board_token": "block",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "dropbox",
+    "ats": "greenhouse",
+    "board_token": "dropbox",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "bugcrowd",
+    "ats": "greenhouse",
+    "board_token": "bugcrowd",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "securityscorecard",
+    "ats": "greenhouse",
+    "board_token": "securityscorecard",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "linear",
+    "ats": "ashby",
+    "board_token": "linear",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "ramp",
+    "ats": "ashby",
+    "board_token": "ramp",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "plaid",
+    "ats": "ashby",
+    "board_token": "plaid",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "benchling",
+    "ats": "ashby",
+    "board_token": "benchling",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "vanta",
+    "ats": "ashby",
+    "board_token": "vanta",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "notion",
+    "ats": "ashby",
+    "board_token": "notion",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "openai",
+    "ats": "ashby",
+    "board_token": "openai",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  },
+  {
+    "company": "hackerone",
+    "ats": "ashby",
+    "board_token": "hackerone",
+    "verified": false,
+    "discovered_at": "2026-07-26T09:00:00Z"
+  }
+]

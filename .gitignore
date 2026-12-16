@@ -1,0 +1,39 @@
+# Personal data — never commit
+data/profile.json
+data/sources/
+data/applications/
+data/tracker.db
+data/adapters/
+data/postings.json
+data/matches.json
+data/JOB_HUNT_REPORT.md
+data/INTERNSHIP_HUNT_REPORT.md
+/*.pdf
+.creds.sh
+.creds
+data/linkedin_posts.json
+data/outreach/
+data/outreach_log.json
+data/emailed_postings.json
+data/email_log.json
+data/email_previews/
+data/last_cycle_summary.md
+data/logs/
+data/.daily_run.lock
+data/.daily_run.lock.d/
+company_research/
+cv/main_*.pdf
+cv/main_*.aux
+cv/main_*.log
+cover_letters/cover_*.pdf
+cover_letters/cover_*.aux
+cover_letters/cover_*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

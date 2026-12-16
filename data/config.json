@@ -1,0 +1,14 @@
+{
+  "_comment": "Start with dry_run:true and raise daily_application_cap slowly. auto_discover triggers company discovery on each cycle. Review dry-run screenshots before turning dry_run off. outreach_dry_run:true writes LinkedIn outreach emails to data/outreach/dry_run/ instead of sending them; set false only after reviewing those previews. email_dry_run:true saves match-digest previews instead of sending.",
+  "match_threshold": 35,
+  "daily_application_cap": 10,
+  "dry_run": true,
+  "auto_discover": true,
+  "email_notifications": true,
+  "email_digest_max": 20,
+  "email_dry_run": false,
+  "linkedin_research": true,
+  "linkedin_outreach": true,
+  "outreach_dry_run": true,
+  "daily_outreach_cap": 5
+}
