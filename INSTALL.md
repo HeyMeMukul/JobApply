@@ -28,7 +28,7 @@ If you are already inside a checkout, stay there and verify with `test -f script
 ### 2. Bootstrap dependencies and runtime files
 
 ```bash
-./scripts/bootstrap.sh --auto-install
+./install.sh                     # same as: ./scripts/bootstrap.sh --auto-install
 ```
 
 This script:

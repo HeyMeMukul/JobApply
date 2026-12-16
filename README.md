@@ -81,7 +81,7 @@ If OpenCode's MCP support differs (different config format or server requirement
 
 ## Setup
 
-0. **Bootstrap**: `./scripts/bootstrap.sh --auto-install` (or `./scripts/bootstrap.sh --check` to verify). This creates dirs/templates, checks/installs CLI tools and Playwright Chromium, and validates configs. See [`INSTALL.md`](INSTALL.md) for the AI-driven install runbook.
+0. **Bootstrap**: `./install.sh` (or `./scripts/bootstrap.sh --auto-install`; `./scripts/bootstrap.sh --check` to verify). This creates dirs/templates, checks/installs CLI tools and Playwright Chromium, and validates configs. See [`INSTALL.md`](INSTALL.md) for the AI-driven install runbook.
 1. **Profile**: Copy `data/profile.json.template` to `data/profile.json` and fill it in, or place your resume/LinkedIn export in `data/sources/` and run `profile-builder`.
 2. **Config**: Review `data/config.json`. **Keep `dry_run: true` for several cycles** until you've reviewed dry-run screenshots and confirmed the tailored materials look right. Raise `daily_application_cap` slowly. Keep `outreach_dry_run: true` until you've reviewed LinkedIn outreach previews.
 3. **MCP**: Playwright MCP is configured in `opencode.json` and `.agents/mcp_config.json`; run `npx -y playwright@latest install chromium` if the browser is missing. Verify the Playwright MCP tools are available in OpenCode/Antigravity before running the applier or linkedin-researcher.

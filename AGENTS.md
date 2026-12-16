@@ -7,7 +7,7 @@ JobApply is a multi-agent job-application pipeline that discovers companies, pul
 Follow `INSTALL.md` end-to-end automatically:
 
 1. Ensure you are in the repo root (`git clone https://github.com/HeyMeMukul/JobApply.git` if needed, or use the current checkout).
-2. Run `./scripts/bootstrap.sh --auto-install` and fix any missing dependency it reports.
+2. Run `./install.sh` (same as `./scripts/bootstrap.sh --auto-install`) and fix any missing dependency it reports.
 3. Build `data/profile.json` from the user's resume/LinkedIn/portfolio sources following `agent/subagents/profile-builder.md`. Every field must trace to a real source; ask the user when ambiguous; never fabricate.
 4. `.creds.sh` is created from `.creds.sh.example` with `chmod 600`. Ask the user to fill SMTP credentials directly in `.creds.sh` (never paste passwords into chat logs). Validate with `python3 scripts/notify_email.py --status` and `--test --dry-run`.
 5. Verify with `./scripts/bootstrap.sh --check` and `python3 -m py_compile scripts/*.py`. Keep `dry_run: true` and `outreach_dry_run: true` in `data/config.json` until the user reviews dry-run output.
